@@ -1,20 +1,20 @@
 #
 # Conditional build:
 %bcond_with	tests		# build with tests
-%define		kdeappsver	26.08.2
+%define		kdeappsver	26.08.3
 %define		kframever	6.29.0
 %define		qtver		5.15.2
 %define		kaname		kdepim-addons
 Summary:	kdepim addons
 Name:		ka6-%{kaname}
-Version:	26.08.2
+Version:	26.08.3
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/release-service/%{kdeappsver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	1497baaa6e0afc1496a590ae5d8c8d59
+# Source0-md5:	8a2c415225d4b25ad7f86d4162c6efa0
 Source1:	%{kaname}-vendor-crates-%{version}.tar.xz
-# Source1-md5:	412d9eec46fc912df1648032c2d42f2d
+# Source1-md5:	0117056936585a06fc6c106ea48e5c77
 URL:		http://www.kde.org/
 BuildRequires:	Qt6Core-devel >= %{qtver}
 BuildRequires:	Qt6Gui-devel
